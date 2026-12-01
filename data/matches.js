@@ -6,7 +6,7 @@ window.TI_DATA = {
   "city": "Shanghai, China",
   "dates": "August 13-23, 2026"
  },
- "generated": 1796096205,
+ "generated": 1796107508,
  "series": [
   {
    "id": "s000",
